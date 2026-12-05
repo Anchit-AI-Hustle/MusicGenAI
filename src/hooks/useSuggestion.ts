@@ -4,7 +4,7 @@ import { ParsedSuggestion } from '@/lib/suggestionParser';
 export function useSuggestion() {
   const [suggestions, setSuggestions] = useState<ParsedSuggestion[]>([]);
   const [isInferring, setIsInferring] = useState(false);
-  const debounceTimer = useRef<NodeJS.Timeout>();
+  const debounceTimer = useRef<NodeJS.Timeout | undefined>(undefined);
   // Use a context ref to prevent race conditions during typing
   const latestContextRef = useRef<string>('');
 

@@ -22,7 +22,7 @@ export function useGenerationJob() {
     route: null
   });
   
-  const pollIntervalRef = useRef<NodeJS.Timeout>();
+  const pollIntervalRef = useRef<NodeJS.Timeout | undefined>(undefined);
 
   const update = useCallback((updates: Partial<JobState>) => {
       setState(prev => ({ ...prev, ...updates }));
