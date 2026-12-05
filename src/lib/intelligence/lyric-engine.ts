@@ -267,7 +267,7 @@ const VERB_HINTS = ["run","fly","fall","rise","love","miss","wait","hold","find"
 
 function extractNouns(prompt: string): string[] {
   if (!prompt) return [];
-  const tokens = prompt.toLowerCase().match(/[a-zA-Z']+/g) ?? [];
+  const tokens: string[] = prompt.toLowerCase().match(/[a-zA-Z']+/g) ?? [];
   const candidates = tokens.filter(t => !STOPWORDS.has(t) && t.length > 2 && !VERB_HINTS.includes(t));
   return Array.from(new Set(candidates)).slice(0, 12);
 }
