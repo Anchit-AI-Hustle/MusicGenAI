@@ -69,7 +69,7 @@
     "react-hook-form": "^7.92.0",
     "react-resizable-panels": "^4.19.1",
     "react-router-dom": "^6.30.1",
-    "recharts": "^2.15.4",
+    "recharts": "^3.11.3",
     "replicate": "^1.4.0",
     "sonner": "^2.0.8",
     "spessasynth_core": "^4.4.12",
