@@ -65,3 +65,12 @@ Three React contexts under `src/contexts/` (`AuthContext`, `MusicContext`, `Play
 - `lovable-tagger` runs only in `mode === "development"`.
 - Tests use `jsdom` with setup file `src/test/setup.ts`; only `src/**/*.{test,spec}.{ts,tsx}` are picked up.
 - `package.json` pins `spessasynth_core` to `3.26.6` via `overrides` — don't bump it without checking the local synth code in `src/lib/intelligence/local-synth` and `src/hooks/useLocalSynth.ts`.
+
+## Website creation (Taste)
+
+When asked to create, design or redesign a website, landing page, storefront or app screen, start with `.claude/skills/website-creation/SKILL.md`. It finds real references through the `taste-engine` MCP server (in `.mcp.json`), then builds with `taste-search`, `taste-director` or `brand-adherence`.
+
+- This repo's own design system, brand and rules win over any reference. Never copy a reference's name, words, logo or images.
+- Use Taste searches only (1 credit each). Ask before any extraction (20 credits) or brand check (10 to 30).
+- If `taste-engine` is not connected, say so and continue with this repo's design rules.
+- Open the finished page at 390, 820 and 1440 px and fix anything cut off or overlapping before calling it done.
